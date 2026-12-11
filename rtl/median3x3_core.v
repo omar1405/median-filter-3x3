@@ -52,7 +52,9 @@ module median3x3_core #(
         end
     endfunction
 
-    // One compare-exchange level applied to a packed window.
+    // One compare-exchange level applied to a packed window. Blocking
+    // assignments inside a function are fine; older Verilator flags them.
+    /* verilator lint_off BLKSEQ */
     function [9*DW-1:0] cx_level;
         input [9*DW-1:0] din;
         input integer    lv;
@@ -77,6 +79,7 @@ module median3x3_core #(
             end
         end
     endfunction
+    /* verilator lint_on BLKSEQ */
 
     wire [9*DW-1:0] lvl [0:LEVELS];
     wire [LEVELS:0] lv_v, lv_s, lv_e;

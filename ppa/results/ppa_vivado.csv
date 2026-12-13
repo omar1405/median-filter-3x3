@@ -1,5 +1,5 @@
-config,part,tool,clock_ns,wns_ns,wpws_ns,fmax_mhz,lut,lutram,ff,carry,bram,dsp,dyn_power_w,static_power_w
-core_dw8,xczu7ev-ffvc1156-2-e,Vivado 2025.2,2.5,0.943,0.718,561.2,217,19,358,19,0,0,0.023,0.592
-w1920,xczu7ev-ffvc1156-2-e,Vivado 2025.2,2.5,0.568,0.708,517.6,368,19,542,25,1,0,0.03,0.592
-w256,xczu7ev-ffvc1156-2-e,Vivado 2025.2,2.5,0.688,0.718,551.9,403,83,545,24,0,0,0.036,0.592
-w640,xczu7ev-ffvc1156-2-e,Vivado 2025.2,2.5,0.522,0.708,505.6,355,19,536,25,1,0,0.033,0.592
+config,part,tool,clock_ns,wns_ns,wpws_ns,min_period_ns,clock_buffer_fmax_mhz,fmax_mhz,lut,lutram,ff,carry,bram,dsp,dyn_power_w,static_power_w
+core_dw8,xczu7ev-ffvc1156-2-e,Vivado 2025.2,2.5,0.943,0.718,1.064,775.0,642.3,217,19,358,19,0,0,0.023,0.592
+w1920,xczu7ev-ffvc1156-2-e,Vivado 2025.2,2.5,0.568,0.708,1.569,775.0,517.6,368,19,542,25,1,0,0.03,0.592
+w256,xczu7ev-ffvc1156-2-e,Vivado 2025.2,2.5,0.688,0.718,1.064,775.0,551.9,403,83,545,24,0,0,0.036,0.592
+w640,xczu7ev-ffvc1156-2-e,Vivado 2025.2,2.5,0.522,0.708,1.569,775.0,505.6,355,19,536,25,1,0,0.033,0.592
